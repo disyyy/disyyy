@@ -18,7 +18,7 @@
 <a href="https://github.com/disyyy/WebKasir"><img src="assets/project-webkasir.svg" width="49%" alt="WebKasir: cafe point-of-sale system built with React, Express and MongoDB"></a>
 <a href="https://kkn235-cikancana.my.id"><img src="assets/project-kkn-web.svg" width="49%" alt="KKN 235 Website: live village community service site built with HTML, CSS and JavaScript"></a>
 <a href="https://github.com/disyyy/KKN-235-Cikancana-App"><img src="assets/project-kkn-app.svg" width="49%" alt="KKN 235 App: Android app for attendance, duty roster and logbook, built with Kotlin, Compose and Firebase"></a>
-<a href="https://github.com/disyyy/Gerdmate"><img src="assets/project-gerdmate-web.svg" width="49%" alt="Gerdmate Web: health education web app built with React, TypeScript and Vite"></a>
+<a href="https://github.com/disyyy/SiWaris"><img src="assets/project-siwaris.svg" width="49%" alt="Si-Waris: Islamic inheritance calculator, team project where I rewrote the faraid engine with 19 automated tests"></a>
 <a href="https://github.com/disyyy/GERDMateAPPV2"><img src="assets/project-gerdmate-android.svg" width="49%" alt="GERDMate Android: mobile companion app built with Kotlin"></a>
 
 </div>

@@ -13,6 +13,7 @@ text{font-family:'Segoe UI', Inter, -apple-system, BlinkMacSystemFont, Roboto, H
 .fade{opacity:0;animation:fade .6s ease-out forwards}
 @keyframes fade{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
 @media (prefers-reduced-motion:reduce){*{animation:none!important}.fade{opacity:1}.bar,.fill{transform:none}.draw,.trend{stroke-dashoffset:0}.rot:first-of-type{opacity:1}}
+.tilt{transform-origin:129px 96px;animation:tilt 4s ease-in-out infinite}@keyframes tilt{0%,100%{transform:rotate(-4deg)}50%{transform:rotate(4deg)}}
 .spin{transform-origin:203px 110px;animation:spin 6s linear infinite}@keyframes spin{to{transform:rotate(360deg)}}
 .fill{transform-box:fill-box;transform-origin:left;transform:scaleX(0);animation:fx .9s ease-out forwards}
 @keyframes fx{to{transform:scaleX(1)}}</style><rect width="490" height="240" rx="16" class="bg"/>

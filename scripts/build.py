@@ -245,6 +245,16 @@ def illo_ml() -> str:
     return cells + bars
 
 
+def illo_scale() -> str:
+    return """<path d="M129 76v104" stroke="var(--ink)" stroke-width="3"/><rect x="105" y="180" width="48" height="8" rx="3" style="fill:var(--ink)"/>
+<g class="tilt"><path d="M59 96h140" stroke="var(--ink)" stroke-width="3" stroke-linecap="round"/>
+<path d="M59 96l-22 44h44zM199 96l-22 44h44z" fill="none" stroke="var(--muted)" stroke-width="1.5"/>
+<path d="M33 140a26 10 0 0 0 52 0z" class="acc2"/><path d="M173 140a26 10 0 0 0 52 0z" class="acc"/>
+<text x="59" y="128" font-size="13" font-weight="800" text-anchor="middle">1/2</text>
+<text x="199" y="128" font-size="13" font-weight="800" text-anchor="middle">1/6</text></g>
+<circle cx="129" cy="76" r="6" class="acc"/>"""
+
+
 def illo_trophy() -> str:
     rows = "".join(
         f'<rect x="24" y="{70+i*30}" width="128" height="22" rx="5" class="panel fade" stroke="var(--line)" '
@@ -295,9 +305,9 @@ PROJECTS = [
     ("kkn-app", "KKN 235 App", "KKN team app",
      ["Attendance, duty roster, logbook", "with photo proof, work-plan", "progress and PDF export."],
      ["Kotlin", "Compose", "Firebase"], illo_checklist, "app/KKN-235-Cikancana"),
-    ("gerdmate-web", "Gerdmate Web", "Health education web app",
-     ["Learn about GERD and set meal", "reminders. Responsive prototype", "built from a Figma design."],
-     ["React", "TypeScript", "Vite"], illo_article, "gerdmate.app"),
+    ("siwaris", "Si-Waris", "Faraid calculator",
+     ["Team project (System Analyst).", "Rewrote the faraid engine with", "19 automated tests: 'aul, radd."],
+     ["JavaScript", "Node test", "CI"], illo_scale, "siwaris/perhitungan"),
     ("gerdmate-android", "GERDMate Android", "Mobile companion app",
      ["GERD education, meal-time", "reminders and daily logs in a", "native Android app."],
      ["Kotlin", "Android"], illo_phone, "app/GERDMateAPPV2"),
@@ -306,7 +316,8 @@ PROJECTS = [
 
 def project(p) -> str:
     slug, title, kind, lines, tags, illo, url = p
-    css = """.spin{transform-origin:203px 110px;animation:spin 6s linear infinite}@keyframes spin{to{transform:rotate(360deg)}}
+    css = """.tilt{transform-origin:129px 96px;animation:tilt 4s ease-in-out infinite}@keyframes tilt{0%,100%{transform:rotate(-4deg)}50%{transform:rotate(4deg)}}
+.spin{transform-origin:203px 110px;animation:spin 6s linear infinite}@keyframes spin{to{transform:rotate(360deg)}}
 .fill{transform-box:fill-box;transform-origin:left;transform:scaleX(0);animation:fx .9s ease-out forwards}
 @keyframes fx{to{transform:scaleX(1)}}"""
     desc = "".join(f'<text x="268" y="{132+i*19}" font-size="13" class="muted">{esc(l)}</text>' for i, l in enumerate(lines))

@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 490 240" width="490" height="240" role="img" aria-label="Si-Waris: Faraid calculator. Team project (System Analyst). Rewrote the faraid engine with 19 automated tests: &#x27;aul, radd. Built with JavaScript, Node test, CI."><title>Si-Waris: Faraid calculator. Team project (System Analyst). Rewrote the faraid engine with 19 automated tests: &#x27;aul, radd. Built with JavaScript, Node test, CI.</title><style>
+:root{--bg:#fffdf8;--panel:#ffffff;--soft:#f6f1e9;--line:#e9e2d6;--ink:#1f1b16;--muted:#7a7166;
+--acc:#f2612d;--acc2:#1f9e8f;--acc3:#6d5dfc;--ok:#22a55a;--chip:#fbf3ea}
+@media (prefers-color-scheme:dark){:root{--bg:#0d1117;--panel:#151b23;--soft:#1b222c;--line:#2b3440;
+--ink:#e8edf2;--muted:#8d97a3;--acc:#ff8456;--acc2:#3cc9b8;--acc3:#9a8dff;--ok:#3fd07a;--chip:#1e2630}}
+text{font-family:'Segoe UI', Inter, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif;fill:var(--ink)}
+.mono{font-family:'JetBrains Mono', 'Cascadia Code', Consolas, 'SF Mono', Menlo, monospace}
+.muted{fill:var(--muted)}
+.bg{fill:var(--bg)} .panel{fill:var(--panel)} .soft{fill:var(--soft)}
+.stroke{stroke:var(--line);fill:none} .line{fill:var(--line)}
+.acc{fill:var(--acc)} .acc2{fill:var(--acc2)} .acc3{fill:var(--acc3)} .ok{fill:var(--ok)}
+.chip{fill:var(--chip);stroke:var(--line)}
+.fade{opacity:0;animation:fade .6s ease-out forwards}
+@keyframes fade{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}.fade{opacity:1}.bar,.fill{transform:none}.draw,.trend{stroke-dashoffset:0}.rot:first-of-type{opacity:1}}
+.tilt{transform-origin:129px 96px;animation:tilt 4s ease-in-out infinite}@keyframes tilt{0%,100%{transform:rotate(-4deg)}50%{transform:rotate(4deg)}}
+.spin{transform-origin:203px 110px;animation:spin 6s linear infinite}@keyframes spin{to{transform:rotate(360deg)}}
+.fill{transform-box:fill-box;transform-origin:left;transform:scaleX(0);animation:fx .9s ease-out forwards}
+@keyframes fx{to{transform:scaleX(1)}}</style><rect width="490" height="240" rx="16" class="bg"/>
+
+<rect x="4" y="4" width="482" height="232" rx="14" class="panel" stroke="var(--line)"/>
+<path d="M4 48H486" class="stroke"/>
+<circle cx="24" cy="26" r="5.5" fill="#ff5f57"/><circle cx="42" cy="26" r="5.5" fill="#febc2e"/>
+<circle cx="60" cy="26" r="5.5" fill="#28c840"/>
+<rect x="80" y="15" width="145" height="24" rx="7" class="soft"/>
+<text x="92" y="31" font-size="11.5" class="muted">si-waris</text>
+<rect x="235" y="15" width="235" height="24" rx="12" class="soft"/>
+<text x="251" y="31" font-size="11.5" class="mono muted">🔒 siwaris/perhitungan</text>
+
+<rect x="14" y="58" width="230" height="168" rx="10" class="soft" opacity=".55"/>
+<path d="M129 76v104" stroke="var(--ink)" stroke-width="3"/><rect x="105" y="180" width="48" height="8" rx="3" style="fill:var(--ink)"/>
+<g class="tilt"><path d="M59 96h140" stroke="var(--ink)" stroke-width="3" stroke-linecap="round"/>
+<path d="M59 96l-22 44h44zM199 96l-22 44h44z" fill="none" stroke="var(--muted)" stroke-width="1.5"/>
+<path d="M33 140a26 10 0 0 0 52 0z" class="acc2"/><path d="M173 140a26 10 0 0 0 52 0z" class="acc"/>
+<text x="59" y="128" font-size="13" font-weight="800" text-anchor="middle">1/2</text>
+<text x="199" y="128" font-size="13" font-weight="800" text-anchor="middle">1/6</text></g>
+<circle cx="129" cy="76" r="6" class="acc"/>
+<text x="268" y="84" font-size="11" class="muted" font-weight="700" letter-spacing="1">FARAID CALCULATOR</text>
+<text x="268" y="110" font-size="19" font-weight="800">Si-Waris<tspan fill="var(--acc)"> ↗</tspan></text>
+<text x="268" y="132" font-size="13" class="muted">Team project (System Analyst).</text><text x="268" y="151" font-size="13" class="muted">Rewrote the faraid engine with</text><text x="268" y="170" font-size="13" class="muted">19 automated tests: &#x27;aul, radd.</text><rect x="268.0" y="200" width="84" height="22" rx="6" class="chip"/><text x="277.0" y="215" font-size="11" class="mono">JavaScript</text><rect x="358.0" y="200" width="77" height="22" rx="6" class="chip"/><text x="367.0" y="215" font-size="11" class="mono">Node test</text><rect x="441.4" y="200" width="31" height="22" rx="6" class="chip"/><text x="450.4" y="215" font-size="11" class="mono">CI</text></svg>
