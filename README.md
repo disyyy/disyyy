@@ -2,6 +2,7 @@
 
 <img src="assets/hero.svg" width="100%" alt="Syafiq Albari: Web Developer and informatics student from Indonesia. I build web apps that digitize small businesses. Open to internship.">
 
+<a href="https://disyyy.github.io"><b>🌐 Portfolio</b></a> ·
 <a href="https://www.linkedin.com/in/syafiqalbariii99">LinkedIn</a> ·
 <a href="mailto:albarisyafiq04@gmail.com">Email</a> ·
 <a href="https://github.com/disyyy?tab=repositories">All repositories</a>
