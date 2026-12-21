@@ -247,7 +247,7 @@ def illo_ml() -> str:
 
 PROJECTS = [
     ("webkasir", "WebKasir", "Cafe point-of-sale system",
-     ["REST API for login, menu and", "orders (JWT-secured), with a", "React login and dashboard."],
+     ["Take orders, track their status,", "manage the menu and see daily", "sales, all in one dashboard."],
      ["React", "Express", "MongoDB"], illo_pos, "localhost:3000/dashboard"),
     ("gerdmate-web", "Gerdmate Web", "Health education web app",
      ["Learn about GERD and set meal", "reminders. Responsive prototype", "built from a Figma design."],
