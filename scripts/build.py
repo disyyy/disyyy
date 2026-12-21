@@ -328,10 +328,10 @@ def project(p) -> str:
 
 # --------------------------------------------------------------------------- stack (kanban)
 STACK = [
-    ("Frontend", "var(--acc)", ["HTML & CSS", "JavaScript", "TypeScript", "React", "Tailwind CSS", "Bootstrap", "jQuery"]),
-    ("Backend & Data", "var(--acc2)", ["Node.js", "Express", "PHP", "MongoDB", "Redis", "Elasticsearch", "REST API · JWT"]),
-    ("Mobile & ML", "var(--acc3)", ["Kotlin", "Android Studio", "Python", "scikit-learn", "CNN", "Jupyter"]),
-    ("Tools", "var(--ok)", ["Git & GitHub", "Postman", "Figma", "VS Code", "Laravel Herd"]),
+    ("Frontend", "var(--acc)", ["HTML & CSS", "JavaScript", "TypeScript", "React", "Next.js", "Tailwind CSS", "Bootstrap", "jQuery"]),
+    ("Backend & Data", "var(--acc2)", ["Node.js", "Express", "PHP", "MySQL", "PostgreSQL", "MongoDB", "Firebase", "REST API · JWT"]),
+    ("Mobile & ML", "var(--acc3)", ["Kotlin", "Jetpack Compose", "Android Studio", "Python", "scikit-learn", "OpenCV", "Jupyter"]),
+    ("Tools", "var(--ok)", ["Git & GitHub", "Docker", "Vercel", "Postman", "Figma", "VS Code"]),
 ]
 
 

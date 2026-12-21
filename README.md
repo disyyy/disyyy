@@ -25,7 +25,7 @@
 
 ### 🧰 Toolbox
 
-<img src="assets/stack.svg" width="100%" alt="Tech stack. Frontend: HTML and CSS, JavaScript, TypeScript, React, Tailwind CSS, Bootstrap, jQuery. Backend and data: Node.js, Express, PHP, MongoDB, Redis, Elasticsearch, REST API with JWT. Mobile and ML: Kotlin, Android Studio, Python, scikit-learn, CNN, Jupyter. Tools: Git and GitHub, Postman, Figma, VS Code, Laravel Herd.">
+<img src="assets/stack.svg" width="100%" alt="Tech stack. Frontend: HTML and CSS, JavaScript, TypeScript, React, Next.js, Tailwind CSS, Bootstrap, jQuery. Backend and data: Node.js, Express, PHP, MySQL, PostgreSQL, MongoDB, Firebase, REST API with JWT. Mobile and ML: Kotlin, Jetpack Compose, Android Studio, Python, scikit-learn, OpenCV, Jupyter. Tools: Git and GitHub, Docker, Vercel, Postman, Figma, VS Code.">
 
 ### 📈 Commit activity
 
