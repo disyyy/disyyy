@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 490 240" width="490" height="240" role="img" aria-label="WebKasir: Cafe point-of-sale system. Login, menu CRUD and order tracking to replace paper notes at the cashier counter. Built with React, Express, MongoDB."><title>WebKasir: Cafe point-of-sale system. Login, menu CRUD and order tracking to replace paper notes at the cashier counter. Built with React, Express, MongoDB.</title><style>
+:root{--bg:#fffdf8;--panel:#ffffff;--soft:#f6f1e9;--line:#e9e2d6;--ink:#1f1b16;--muted:#7a7166;
+--acc:#f2612d;--acc2:#1f9e8f;--acc3:#6d5dfc;--ok:#22a55a;--chip:#fbf3ea}
+@media (prefers-color-scheme:dark){:root{--bg:#0d1117;--panel:#151b23;--soft:#1b222c;--line:#2b3440;
+--ink:#e8edf2;--muted:#8d97a3;--acc:#ff8456;--acc2:#3cc9b8;--acc3:#9a8dff;--ok:#3fd07a;--chip:#1e2630}}
+text{font-family:'Segoe UI', Inter, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif;fill:var(--ink)}
+.mono{font-family:'JetBrains Mono', 'Cascadia Code', Consolas, 'SF Mono', Menlo, monospace}
+.muted{fill:var(--muted)}
+.bg{fill:var(--bg)} .panel{fill:var(--panel)} .soft{fill:var(--soft)}
+.stroke{stroke:var(--line);fill:none} .line{fill:var(--line)}
+.acc{fill:var(--acc)} .acc2{fill:var(--acc2)} .acc3{fill:var(--acc3)} .ok{fill:var(--ok)}
+.chip{fill:var(--chip);stroke:var(--line)}
+.fade{opacity:0;animation:fade .6s ease-out forwards}
+@keyframes fade{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}.fade{opacity:1}.bar,.fill{transform:none}.draw,.trend{stroke-dashoffset:0}.rot:first-of-type{opacity:1}}
+.spin{transform-origin:203px 110px;animation:spin 6s linear infinite}@keyframes spin{to{transform:rotate(360deg)}}
+.fill{transform-box:fill-box;transform-origin:left;transform:scaleX(0);animation:fx .9s ease-out forwards}
+@keyframes fx{to{transform:scaleX(1)}}</style><rect width="490" height="240" rx="16" class="bg"/>
+
+<rect x="4" y="4" width="482" height="232" rx="14" class="panel" stroke="var(--line)"/>
+<path d="M4 48H486" class="stroke"/>
+<circle cx="24" cy="26" r="5.5" fill="#ff5f57"/><circle cx="42" cy="26" r="5.5" fill="#febc2e"/>
+<circle cx="60" cy="26" r="5.5" fill="#28c840"/>
+<rect x="80" y="15" width="145" height="24" rx="7" class="soft"/>
+<text x="92" y="31" font-size="11.5" class="muted">webkasir</text>
+<rect x="235" y="15" width="235" height="24" rx="12" class="soft"/>
+<text x="251" y="31" font-size="11.5" class="mono muted">🔒 localhost:3000/dashboard</text>
+
+<rect x="14" y="58" width="230" height="168" rx="10" class="soft" opacity=".55"/>
+<rect x="22" y="70" width="40" height="34" rx="6" class="soft" stroke="var(--line)"/><rect x="68" y="70" width="40" height="34" rx="6" class="soft" stroke="var(--line)"/><rect x="114" y="70" width="40" height="34" rx="6" class="soft" stroke="var(--line)"/><rect x="22" y="110" width="40" height="34" rx="6" class="soft" stroke="var(--line)"/><rect x="68" y="110" width="40" height="34" rx="6" class="acc" stroke="var(--line)"/><rect x="114" y="110" width="40" height="34" rx="6" class="soft" stroke="var(--line)"/><rect x="22" y="150" width="40" height="34" rx="6" class="soft" stroke="var(--line)"/><rect x="68" y="150" width="40" height="34" rx="6" class="soft" stroke="var(--line)"/><rect x="114" y="150" width="40" height="34" rx="6" class="soft" stroke="var(--line)"/><rect x="164" y="66" width="72" height="128" rx="6" class="soft" stroke="var(--line)"/>
+<text x="176" y="76" font-size="8" class="mono muted" dy="-1">receipt</text><rect x="176" y="80" width="50" height="6" rx="3" class="line fade" style="animation-delay:0.40s"/><rect x="176" y="96" width="36" height="6" rx="3" class="line fade" style="animation-delay:0.75s"/><rect x="176" y="112" width="50" height="6" rx="3" class="line fade" style="animation-delay:1.10s"/><rect x="176" y="128" width="36" height="6" rx="3" class="line fade" style="animation-delay:1.45s"/><rect x="176" y="144" width="50" height="6" rx="3" class="line fade" style="animation-delay:1.80s"/>
+<rect x="172" y="170" width="56" height="16" rx="5" class="acc2"/>
+<text x="200" y="181.5" font-size="9" fill="#fff" text-anchor="middle" font-weight="700" style="fill:#fff">PAY</text>
+<text x="268" y="84" font-size="11" class="muted" font-weight="700" letter-spacing="1">CAFE POINT-OF-SALE SYSTEM</text>
+<text x="268" y="110" font-size="19" font-weight="800">WebKasir<tspan fill="var(--acc)"> ↗</tspan></text>
+<text x="268" y="132" font-size="13" class="muted">Login, menu CRUD and order</text><text x="268" y="151" font-size="13" class="muted">tracking to replace paper notes</text><text x="268" y="170" font-size="13" class="muted">at the cashier counter.</text><rect x="268.0" y="200" width="51" height="22" rx="6" class="chip"/><text x="277.0" y="215" font-size="11" class="mono">React</text><rect x="325.0" y="200" width="64" height="22" rx="6" class="chip"/><text x="334.0" y="215" font-size="11" class="mono">Express</text><rect x="395.2" y="200" width="64" height="22" rx="6" class="chip"/><text x="404.2" y="215" font-size="11" class="mono">MongoDB</text></svg>

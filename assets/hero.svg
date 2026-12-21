@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 420" width="1000" height="420" role="img" aria-label="Syafiq Albari: Web Developer and informatics student from Indonesia. I build web apps that digitize small businesses. Open to internship."><title>Syafiq Albari: Web Developer and informatics student from Indonesia. I build web apps that digitize small businesses. Open to internship.</title><style>
+:root{--bg:#fffdf8;--panel:#ffffff;--soft:#f6f1e9;--line:#e9e2d6;--ink:#1f1b16;--muted:#7a7166;
+--acc:#f2612d;--acc2:#1f9e8f;--acc3:#6d5dfc;--ok:#22a55a;--chip:#fbf3ea}
+@media (prefers-color-scheme:dark){:root{--bg:#0d1117;--panel:#151b23;--soft:#1b222c;--line:#2b3440;
+--ink:#e8edf2;--muted:#8d97a3;--acc:#ff8456;--acc2:#3cc9b8;--acc3:#9a8dff;--ok:#3fd07a;--chip:#1e2630}}
+text{font-family:'Segoe UI', Inter, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif;fill:var(--ink)}
+.mono{font-family:'JetBrains Mono', 'Cascadia Code', Consolas, 'SF Mono', Menlo, monospace}
+.muted{fill:var(--muted)}
+.bg{fill:var(--bg)} .panel{fill:var(--panel)} .soft{fill:var(--soft)}
+.stroke{stroke:var(--line);fill:none} .line{fill:var(--line)}
+.acc{fill:var(--acc)} .acc2{fill:var(--acc2)} .acc3{fill:var(--acc3)} .ok{fill:var(--ok)}
+.chip{fill:var(--chip);stroke:var(--line)}
+.fade{opacity:0;animation:fade .6s ease-out forwards}
+@keyframes fade{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}.fade{opacity:1}.bar,.fill{transform:none}.draw,.trend{stroke-dashoffset:0}.rot:first-of-type{opacity:1}}
+
+.rot{opacity:0;animation:rot 9s infinite}
+@keyframes rot{0%{opacity:0;transform:translateY(10px)}4%,30%{opacity:1;transform:none}
+34%,100%{opacity:0;transform:translateY(-10px)}}
+.pulse{transform-box:fill-box;transform-origin:center;animation:pulse 2s ease-out infinite}
+@keyframes pulse{0%{transform:scale(1);opacity:.6}100%{transform:scale(3);opacity:0}}
+.draw{stroke-dasharray:420;stroke-dashoffset:420;animation:draw 1.8s .3s ease-out forwards}
+@keyframes draw{to{stroke-dashoffset:0}}
+.bar{transform-box:fill-box;transform-origin:bottom;transform:scaleY(0);animation:grow .7s ease-out forwards}
+@keyframes grow{to{transform:scaleY(1)}}
+.toast{opacity:0;animation:toast 6s 1.6s infinite}
+@keyframes toast{0%{opacity:0;transform:translateY(8px)}8%,60%{opacity:1;transform:none}70%,100%{opacity:0}}
+.cursor{animation:blink 1s steps(1) infinite} @keyframes blink{50%{opacity:0}}
+</style>
+<defs><pattern id="dots" width="18" height="18" patternUnits="userSpaceOnUse">
+<circle cx="2" cy="2" r="1" fill="var(--line)"/></pattern>
+<linearGradient id="ar" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="var(--acc)" stop-opacity=".28"/>
+<stop offset="1" stop-color="var(--acc)" stop-opacity="0"/></linearGradient></defs>
+<rect width="1000" height="420" rx="18" class="bg"/>
+
+<rect x="8" y="8" width="984" height="404" rx="16" class="panel" stroke="var(--line)"/>
+<path d="M8 52H992" class="stroke"/>
+<circle cx="28" cy="30" r="5.5" fill="#ff5f57"/><circle cx="46" cy="30" r="5.5" fill="#febc2e"/>
+<circle cx="64" cy="30" r="5.5" fill="#28c840"/>
+<rect x="84" y="19" width="170" height="24" rx="7" class="soft"/>
+<text x="96" y="35" font-size="11.5" class="muted">syafiq — portfolio</text>
+<rect x="264" y="19" width="712" height="24" rx="12" class="soft"/>
+<text x="280" y="35" font-size="11.5" class="mono muted">🔒 github.com/disyyy</text>
+
+<rect x="9" y="53" width="982" height="358" fill="url(#dots)" opacity=".7"/>
+
+<g class="fade" style="animation-delay:.1s">
+<rect x="56" y="90" width="178" height="30" rx="15" class="chip"/>
+<circle cx="74" cy="105" r="5" class="ok pulse"/><circle cx="74" cy="105" r="5" class="ok"/>
+<text x="88" y="110" font-size="13" font-weight="600">Open to internship</text></g>
+
+<g class="fade" style="animation-delay:.25s">
+<text x="56" y="160" font-size="18" class="muted">Hi there, I'm</text>
+<text x="54" y="212" font-size="52" font-weight="800" letter-spacing="-1">Syafiq Albari<tspan fill="var(--acc)">.</tspan></text></g>
+
+<text x="56" y="250" font-size="24" font-weight="600" class="fade" style="animation-delay:.4s"><tspan class="muted">I build web apps that</tspan></text>
+<g transform="translate(0 30)"><text x="56" y="250" font-size="24" font-weight="600" class="rot" style="animation-delay:0s" fill="var(--acc)"><tspan fill="var(--acc)">digitize small businesses.</tspan></text><text x="56" y="250" font-size="24" font-weight="600" class="rot" style="animation-delay:3s" fill="var(--acc)"><tspan fill="var(--acc)">turn data into decisions.</tspan></text><text x="56" y="250" font-size="24" font-weight="600" class="rot" style="animation-delay:6s" fill="var(--acc)"><tspan fill="var(--acc)">save teams hours of work.</tspan></text></g>
+<rect x="56.0" y="300" width="62" height="26.5" rx="13.25" class="chip"/><circle cx="68.0" cy="313.25" r="3.5" fill="#61dafb"/><text x="76.0" y="316.0" font-size="12.5">React</text><rect x="126.25" y="300" width="77" height="26.5" rx="13.25" class="chip"/><circle cx="138.25" cy="313.25" r="3.5" fill="#3c873a"/><text x="146.25" y="316.0" font-size="12.5">Node.js</text><rect x="211.0" y="300" width="77" height="26.5" rx="13.25" class="chip"/><circle cx="223.0" cy="313.25" r="3.5" fill="var(--muted)"/><text x="231.0" y="316.0" font-size="12.5">Express</text><rect x="295.75" y="300" width="77" height="26.5" rx="13.25" class="chip"/><circle cx="307.75" cy="313.25" r="3.5" fill="#47a248"/><text x="315.75" y="316.0" font-size="12.5">MongoDB</text><rect x="380.5" y="300" width="84" height="26.5" rx="13.25" class="chip"/><circle cx="392.5" cy="313.25" r="3.5" fill="#06b6d4"/><text x="400.5" y="316.0" font-size="12.5">Tailwind</text>
+<text x="56" y="372" font-size="13" class="muted fade" style="animation-delay:.7s">Informatics student · Web Developer · Indonesia</text>
+
+<g class="fade" style="animation-delay:.5s">
+<rect x="612" y="84" width="350" height="290" rx="14" class="panel" stroke="var(--line)"/>
+<text x="634" y="114" font-size="13" font-weight="700">Business dashboard</text>
+<text x="940" y="114" font-size="11" class="muted" text-anchor="end">live</text>
+<circle cx="946" cy="110" r="3.5" class="ok"/>
+<path d="M640,220 L680,208 L720,214 L760,190 L800,196 L840,172 L880,178 L920,158 L920,240 L640,240 Z" fill="url(#ar)" class="fade" style="animation-delay:1.4s"/>
+<path d="M640,220 L680,208 L720,214 L760,190 L800,196 L840,172 L880,178 L920,158" fill="none" stroke="var(--acc)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" class="draw"/>
+<circle cx="920" cy="158" r="5" class="acc fade" style="animation-delay:2s"/>
+<path d="M634 336H940" class="stroke"/>
+<rect x="652" y="300" width="26" height="30" rx="5" class="bar" style="animation-delay:0.80s" fill="var(--acc2)"/><rect x="698" y="284" width="26" height="46" rx="5" class="bar" style="animation-delay:0.92s" fill="var(--acc2)"/><rect x="744" y="292" width="26" height="38" rx="5" class="bar" style="animation-delay:1.04s" fill="var(--acc2)"/><rect x="790" y="272" width="26" height="58" rx="5" class="bar" style="animation-delay:1.16s" fill="var(--acc)"/><rect x="836" y="286" width="26" height="44" rx="5" class="bar" style="animation-delay:1.28s" fill="var(--acc2)"/><rect x="882" y="264" width="26" height="66" rx="5" class="bar" style="animation-delay:1.40s" fill="var(--acc)"/>
+</g>
+<g class="toast"><rect x="760" y="160" width="182" height="40" rx="10" class="panel" stroke="var(--line)"/>
+<rect x="772" y="170" width="20" height="20" rx="6" class="acc2"/>
+<path d="M777 180l4 4 7-8" stroke="#fff" stroke-width="2.2" fill="none" stroke-linecap="round"/>
+<text x="802" y="185" font-size="12.5" font-weight="600">Order saved ✔</text></g>
+</svg>
