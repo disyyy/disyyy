@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 490 240" width="490" height="240" role="img" aria-label="KKN 235 Website: Village program site. Live site for a 40-day village program: work plans, gallery and news, SEO-ready on Vercel. Built with HTML, CSS, JavaScript."><title>KKN 235 Website: Village program site. Live site for a 40-day village program: work plans, gallery and news, SEO-ready on Vercel. Built with HTML, CSS, JavaScript.</title><style>
+:root{--bg:#fffdf8;--panel:#ffffff;--soft:#f6f1e9;--line:#e9e2d6;--ink:#1f1b16;--muted:#7a7166;
+--acc:#f2612d;--acc2:#1f9e8f;--acc3:#6d5dfc;--ok:#22a55a;--chip:#fbf3ea}
+@media (prefers-color-scheme:dark){:root{--bg:#0d1117;--panel:#151b23;--soft:#1b222c;--line:#2b3440;
+--ink:#e8edf2;--muted:#8d97a3;--acc:#ff8456;--acc2:#3cc9b8;--acc3:#9a8dff;--ok:#3fd07a;--chip:#1e2630}}
+text{font-family:'Segoe UI', Inter, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif;fill:var(--ink)}
+.mono{font-family:'JetBrains Mono', 'Cascadia Code', Consolas, 'SF Mono', Menlo, monospace}
+.muted{fill:var(--muted)}
+.bg{fill:var(--bg)} .panel{fill:var(--panel)} .soft{fill:var(--soft)}
+.stroke{stroke:var(--line);fill:none} .line{fill:var(--line)}
+.acc{fill:var(--acc)} .acc2{fill:var(--acc2)} .acc3{fill:var(--acc3)} .ok{fill:var(--ok)}
+.chip{fill:var(--chip);stroke:var(--line)}
+.fade{opacity:0;animation:fade .6s ease-out forwards}
+@keyframes fade{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}.fade{opacity:1}.bar,.fill{transform:none}.draw,.trend{stroke-dashoffset:0}.rot:first-of-type{opacity:1}}
+.spin{transform-origin:203px 110px;animation:spin 6s linear infinite}@keyframes spin{to{transform:rotate(360deg)}}
+.fill{transform-box:fill-box;transform-origin:left;transform:scaleX(0);animation:fx .9s ease-out forwards}
+@keyframes fx{to{transform:scaleX(1)}}</style><rect width="490" height="240" rx="16" class="bg"/>
+
+<rect x="4" y="4" width="482" height="232" rx="14" class="panel" stroke="var(--line)"/>
+<path d="M4 48H486" class="stroke"/>
+<circle cx="24" cy="26" r="5.5" fill="#ff5f57"/><circle cx="42" cy="26" r="5.5" fill="#febc2e"/>
+<circle cx="60" cy="26" r="5.5" fill="#28c840"/>
+<rect x="80" y="15" width="145" height="24" rx="7" class="soft"/>
+<text x="92" y="31" font-size="11.5" class="muted">kkn 235 website</text>
+<rect x="235" y="15" width="235" height="24" rx="12" class="soft"/>
+<text x="251" y="31" font-size="11.5" class="mono muted">🔒 kkn235-cikancana.my.id</text>
+
+<rect x="14" y="58" width="230" height="168" rx="10" class="soft" opacity=".55"/>
+<rect x="22" y="66" width="214" height="152" rx="8" class="soft" stroke="var(--line)"/>
+<circle cx="190" cy="100" r="16" class="acc fade" style="animation-delay:.3s"/>
+<path d="M22 170 Q70 120 120 160 T236 140 V218 H22Z" class="acc2" opacity=".55"/>
+<path d="M22 190 Q90 160 150 186 T236 176 V218 H22Z" class="acc2" opacity=".9"/>
+<path d="M40 205h40M95 200h50M160 207h50" stroke="#fff" stroke-width="2" opacity=".5"/>
+<rect x="34" y="78" width="70" height="8" rx="4" class="panel"/><rect x="34" y="92" width="48" height="6" rx="3" class="panel" opacity=".7"/>
+<text x="268" y="84" font-size="11" class="muted" font-weight="700" letter-spacing="1">VILLAGE PROGRAM SITE</text>
+<text x="268" y="110" font-size="19" font-weight="800">KKN 235 Website<tspan fill="var(--acc)"> ↗</tspan></text>
+<text x="268" y="132" font-size="13" class="muted">Live site for a 40-day village</text><text x="268" y="151" font-size="13" class="muted">program: work plans, gallery and</text><text x="268" y="170" font-size="13" class="muted">news, SEO-ready on Vercel.</text><rect x="268.0" y="200" width="44" height="22" rx="6" class="chip"/><text x="277.0" y="215" font-size="11" class="mono">HTML</text><rect x="318.4" y="200" width="38" height="22" rx="6" class="chip"/><text x="327.4" y="215" font-size="11" class="mono">CSS</text><rect x="362.2" y="200" width="84" height="22" rx="6" class="chip"/><text x="371.2" y="215" font-size="11" class="mono">JavaScript</text></svg>

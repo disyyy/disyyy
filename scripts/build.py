@@ -245,19 +245,62 @@ def illo_ml() -> str:
     return cells + bars
 
 
+def illo_trophy() -> str:
+    rows = "".join(
+        f'<rect x="24" y="{70+i*30}" width="128" height="22" rx="5" class="panel fade" stroke="var(--line)" '
+        f'style="animation-delay:{.3+i*.25:.2f}s"/><rect x="32" y="{78+i*30}" width="{60-(i%2)*18}" height="6" rx="3" class="line"/>'
+        f'<rect x="{112}" y="{75+i*30}" width="32" height="12" rx="6" class="{"ok" if i < 3 else "acc"}"/>'
+        for i in range(4)
+    )
+    return rows + """<path d="M178 92h44v14c0 18-10 30-22 30s-22-12-22-30z" class="acc"/>
+<path d="M178 98h-10c0 12 6 18 14 18M222 98h10c0 12-6 18-14 18" stroke="var(--acc)" stroke-width="3" fill="none"/>
+<rect x="194" y="136" width="12" height="20" class="acc"/><rect x="182" y="156" width="36" height="10" rx="3" class="acc"/>
+<text x="200" y="118" font-size="16" font-weight="800" text-anchor="middle" fill="#fff" style="fill:#fff">1</text>
+<text x="200" y="190" font-size="10" text-anchor="middle" class="muted">SGD-RC</text>"""
+
+
+def illo_landscape() -> str:
+    return """<rect x="22" y="66" width="214" height="152" rx="8" class="soft" stroke="var(--line)"/>
+<circle cx="190" cy="100" r="16" class="acc fade" style="animation-delay:.3s"/>
+<path d="M22 170 Q70 120 120 160 T236 140 V218 H22Z" class="acc2" opacity=".55"/>
+<path d="M22 190 Q90 160 150 186 T236 176 V218 H22Z" class="acc2" opacity=".9"/>
+<path d="M40 205h40M95 200h50M160 207h50" stroke="#fff" stroke-width="2" opacity=".5"/>
+<rect x="34" y="78" width="70" height="8" rx="4" class="panel"/><rect x="34" y="92" width="48" height="6" rx="3" class="panel" opacity=".7"/>"""
+
+
+def illo_checklist() -> str:
+    items = "".join(
+        f'<g class="fade" style="animation-delay:{.3+i*.25:.2f}s"><rect x="96" y="{92+i*24}" width="60" height="18" rx="5" class="soft" stroke="var(--line)"/>'
+        f'<rect x="101" y="{97+i*24}" width="8" height="8" rx="2" class="{"ok" if i < 3 else "line"}"/>'
+        f'<rect x="114" y="{99+i*24}" width="{34-(i%2)*10}" height="4" rx="2" class="line"/></g>'
+        for i in range(4)
+    )
+    return f"""<rect x="84" y="64" width="84" height="134" rx="14" class="panel" stroke="var(--ink)" stroke-width="2"/>
+<rect x="112" y="70" width="28" height="5" rx="2.5" class="line"/>{items}
+<rect x="96" y="188" width="60" height="4" rx="2" class="line"/>
+<circle cx="196" cy="96" r="14" class="acc3 fade" style="animation-delay:1.3s"/>
+<path d="M190 96l4 4 8-8" stroke="#fff" stroke-width="2.4" fill="none" stroke-linecap="round" class="fade" style="animation-delay:1.3s"/>"""
+
+
 PROJECTS = [
+    ("sgdrc", "Website SGDRC", "Robotics competition site",
+     ["Registration with email verification,", "payment checks, admin dashboard", "and PDF certificates."],
+     ["Next.js", "MySQL", "JWT"], illo_trophy, "sgdrc/admin/dashboard"),
     ("webkasir", "WebKasir", "Cafe point-of-sale system",
      ["Take orders, track their status,", "manage the menu and see daily", "sales, all in one dashboard."],
      ["React", "Express", "MongoDB"], illo_pos, "localhost:3000/dashboard"),
+    ("kkn-web", "KKN 235 Website", "Village program site",
+     ["Live site for a 40-day village", "program: work plans, gallery and", "news, SEO-ready on Vercel."],
+     ["HTML", "CSS", "JavaScript"], illo_landscape, "kkn235-cikancana.my.id"),
+    ("kkn-app", "KKN 235 App", "KKN team app",
+     ["Attendance, duty roster, logbook", "with photo proof, work-plan", "progress and PDF export."],
+     ["Kotlin", "Compose", "Firebase"], illo_checklist, "app/KKN-235-Cikancana"),
     ("gerdmate-web", "Gerdmate Web", "Health education web app",
      ["Learn about GERD and set meal", "reminders. Responsive prototype", "built from a Figma design."],
      ["React", "TypeScript", "Vite"], illo_article, "gerdmate.app"),
     ("gerdmate-android", "GERDMate Android", "Mobile companion app",
      ["GERD education, meal-time", "reminders and daily logs in a", "native Android app."],
      ["Kotlin", "Android"], illo_phone, "app/GERDMateAPPV2"),
-    ("fruit", "Fruit Classification", "ML classification model",
-     ["Tells oranges from grapefruit by", "size and color, comparing Decision", "Tree, Naive Bayes and SVM."],
-     ["Python", "scikit-learn"], illo_ml, "src/main.py"),
 ]
 
 
