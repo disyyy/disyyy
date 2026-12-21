@@ -17,14 +17,14 @@
 
 <a href="https://github.com/disyyy/Website-SGDRC"><img src="assets/project-sgdrc.svg" width="49%" alt="Website SGDRC: robotics competition site with registration, admin dashboard and PDF certificates, built with Next.js and MySQL"></a>
 <a href="https://github.com/disyyy/WebKasir"><img src="assets/project-webkasir.svg" width="49%" alt="WebKasir: cafe point-of-sale system built with React, Express and MongoDB"></a>
-<a href="https://disyyy.github.io/KKN-235-Cikancana-Web/"><img src="assets/project-kkn-web.svg" width="49%" alt="KKN 235 Website: live village community service site built with HTML, CSS and JavaScript"></a>
+<a href="https://kkn-cikancana-235.vercel.app/"><img src="assets/project-kkn-web.svg" width="49%" alt="KKN 235 Website: live village community service site built with HTML, CSS and JavaScript"></a>
 <a href="https://github.com/disyyy/KKN-235-Cikancana-App"><img src="assets/project-kkn-app.svg" width="49%" alt="KKN 235 App: Android app for attendance, duty roster and logbook, built with Kotlin, Compose and Firebase"></a>
 <a href="https://github.com/disyyy/SiWaris"><img src="assets/project-siwaris.svg" width="49%" alt="Si-Waris: Islamic inheritance calculator, team project where I rewrote the faraid engine with 19 automated tests"></a>
 <a href="https://github.com/disyyy/GERDMateAPPV2"><img src="assets/project-gerdmate-android.svg" width="49%" alt="GERDMate Android: mobile companion app built with Kotlin"></a>
 
 </div>
 
-<p align="center"><b>🚀 Live demos:</b> <a href="https://disyyy.github.io/SiWaris/">Si-Waris</a> · <a href="https://disyyy.github.io/KKN-235-Cikancana-Web/">KKN 235 Website</a></p>
+<p align="center"><b>🚀 Live demos:</b> <a href="https://disyyy.github.io/SiWaris/">Si-Waris</a> · <a href="https://kkn-cikancana-235.vercel.app/">KKN 235 Website</a></p>
 
 ### 🧰 Toolbox
 
