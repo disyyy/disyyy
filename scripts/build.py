@@ -301,7 +301,7 @@ PROJECTS = [
      ["React", "Express", "MongoDB"], illo_pos, "localhost:3000/dashboard"),
     ("kkn-web", "KKN 235 Website", "Village program site",
      ["Live site for a 40-day village", "program: work plans, gallery and", "news, SEO-ready on Vercel."],
-     ["HTML", "CSS", "JavaScript"], illo_landscape, "kkn235-cikancana.my.id"),
+     ["HTML", "CSS", "JavaScript"], illo_landscape, "kkn-cikancana-235.vercel.app"),
     ("kkn-app", "KKN 235 App", "KKN team app",
      ["Attendance, duty roster, logbook", "with photo proof, work-plan", "progress and PDF export."],
      ["Kotlin", "Compose", "Firebase"], illo_checklist, "app/KKN-235-Cikancana"),
