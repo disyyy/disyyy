@@ -233,21 +233,21 @@ def illo_phone() -> str:
 def illo_ml() -> str:
     cells = "".join(
         f'<rect x="{22+(i%3)*44}" y="{66+(i//3)*44}" width="38" height="38" rx="7" class="soft" stroke="var(--line)"/>'
-        f'<circle cx="{41+(i%3)*44}" cy="{85+(i//3)*44}" r="10" fill="{["#e63946","#f4a261","#2a9d8f","#e9c46a","#8ab17d","#e76f51","#f4a261","#e63946","#8ab17d"][i]}"/>'
+        f'<circle cx="{41+(i%3)*44}" cy="{85+(i//3)*44}" r="10" fill="{["#f4a261","#e76f51","#f4a261","#e9967a","#f4a261","#e76f51","#e9967a","#f4a261","#e76f51"][i]}"/>'
         for i in range(9)
     )
     bars = "".join(
         f'<text x="160" y="{90+i*30}" font-size="9" class="muted">{lab}</text>'
         f'<rect x="160" y="{95+i*30}" width="70" height="7" rx="3.5" class="line"/>'
         f'<rect x="160" y="{95+i*30}" width="{w}" height="7" rx="3.5" fill="{c}" class="fill" style="animation-delay:{.4+i*.25:.2f}s"/>'
-        for i, (lab, w, c) in enumerate([("apple", 64, "var(--acc)"), ("orange", 22, "var(--acc2)"), ("banana", 9, "var(--acc3)")])
+        for i, (lab, w, c) in enumerate([("tree 94%", 66, "var(--acc)"), ("svm 94%", 65, "var(--acc2)"), ("bayes 92%", 64, "var(--acc3)")])
     )
     return cells + bars
 
 
 PROJECTS = [
     ("webkasir", "WebKasir", "Cafe point-of-sale system",
-     ["Login, menu CRUD and order", "tracking to replace paper notes", "at the cashier counter."],
+     ["REST API for login, menu and", "orders (JWT-secured), with a", "React login and dashboard."],
      ["React", "Express", "MongoDB"], illo_pos, "localhost:3000/dashboard"),
     ("gerdmate-web", "Gerdmate Web", "Health education web app",
      ["Learn about GERD and set meal", "reminders. Responsive prototype", "built from a Figma design."],
@@ -255,9 +255,9 @@ PROJECTS = [
     ("gerdmate-android", "GERDMate Android", "Mobile companion app",
      ["GERD education, meal-time", "reminders and daily logs in a", "native Android app."],
      ["Kotlin", "Android"], illo_phone, "app/GERDMateAPPV2"),
-    ("fruit", "Fruit Classification", "Image classification model",
-     ["Classifies fruit photos with a", "convolutional neural network,", "from dataset prep to evaluation."],
-     ["Python", "CNN", "Jupyter"], illo_ml, "notebook.ipynb"),
+    ("fruit", "Fruit Classification", "ML classification model",
+     ["Tells oranges from grapefruit by", "size and color, comparing Decision", "Tree, Naive Bayes and SVM."],
+     ["Python", "scikit-learn"], illo_ml, "src/main.py"),
 ]
 
 

@@ -17,7 +17,7 @@
 <a href="https://github.com/disyyy/WebKasir"><img src="assets/project-webkasir.svg" width="49%" alt="WebKasir: cafe point-of-sale system built with React, Express and MongoDB"></a>
 <a href="https://github.com/disyyy/Gerdmate"><img src="assets/project-gerdmate-web.svg" width="49%" alt="Gerdmate Web: health education web app built with React, TypeScript and Vite"></a>
 <a href="https://github.com/disyyy/GERDMateAPPV2"><img src="assets/project-gerdmate-android.svg" width="49%" alt="GERDMate Android: mobile companion app built with Kotlin"></a>
-<a href="https://github.com/disyyy/fruit-classification"><img src="assets/project-fruit.svg" width="49%" alt="Fruit Classification: image classification model with a CNN in Python"></a>
+<a href="https://github.com/disyyy/fruit-classification"><img src="assets/project-fruit.svg" width="49%" alt="Fruit Classification: orange vs grapefruit classifier comparing Decision Tree, Naive Bayes and SVM"></a>
 
 </div>
 
