@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 128" width="1000" height="128" role="img" aria-label="24 public repositories, 88 contributions in the last year, main stack MERN, focus on web for business."><title>24 public repositories, 88 contributions in the last year, main stack MERN, focus on web for business.</title><style>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 128" width="1000" height="128" role="img" aria-label="32 public repositories, 91 contributions in the last year, main stack MERN, focus on web for business."><title>32 public repositories, 91 contributions in the last year, main stack MERN, focus on web for business.</title><style>
 :root{--bg:#fffdf8;--panel:#ffffff;--soft:#f6f1e9;--line:#e9e2d6;--ink:#1f1b16;--muted:#7a7166;
 --acc:#f2612d;--acc2:#1f9e8f;--acc3:#6d5dfc;--ok:#22a55a;--chip:#fbf3ea}
 @media (prefers-color-scheme:dark){:root{--bg:#0d1117;--panel:#151b23;--soft:#1b222c;--line:#2b3440;
@@ -17,12 +17,12 @@ text{font-family:'Segoe UI', Inter, -apple-system, BlinkMacSystemFont, Roboto, H
 <rect x="8" y="8" width="236" height="112" rx="14" class="panel" stroke="var(--line)"/>
 <rect x="8" y="28" width="4" height="30" rx="2" fill="var(--acc)"/>
 <text x="30" y="42" font-size="12.5" class="muted" font-weight="600">PUBLIC REPOSITORIES</text>
-<text x="30" y="84" font-size="32" font-weight="800" letter-spacing="-.5">24</text>
+<text x="30" y="84" font-size="32" font-weight="800" letter-spacing="-.5">32</text>
 <text x="30" y="106" font-size="12" class="muted">on GitHub</text></g><g class="fade" style="animation-delay:0.22s">
 <rect x="256" y="8" width="236" height="112" rx="14" class="panel" stroke="var(--line)"/>
 <rect x="256" y="28" width="4" height="30" rx="2" fill="var(--acc2)"/>
 <text x="278" y="42" font-size="12.5" class="muted" font-weight="600">CONTRIBUTIONS</text>
-<text x="278" y="84" font-size="32" font-weight="800" letter-spacing="-.5">88</text>
+<text x="278" y="84" font-size="32" font-weight="800" letter-spacing="-.5">91</text>
 <text x="278" y="106" font-size="12" class="muted">in the last 12 months</text></g><g class="fade" style="animation-delay:0.34s">
 <rect x="504" y="8" width="236" height="112" rx="14" class="panel" stroke="var(--line)"/>
 <rect x="504" y="28" width="4" height="30" rx="2" fill="var(--acc3)"/>
